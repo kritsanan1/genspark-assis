@@ -1,0 +1,13 @@
+# GenSpark AI Assistant Dependencies
+
+# Core dependencies
+requests>=2.28.0
+python-dotenv>=0.19.0
+
+# Development dependencies
+pytest>=7.0.0
+black>=22.0.0
+flake8>=4.0.0
+
+# Optional dependencies based on project needs
+# Add more dependencies as needed
